@@ -68,3 +68,20 @@ main{flex:1}
 .foot a{color:var(--teal)}
 @media(max-width:850px){.navigation-grid,.empty-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.navigation-grid,.empty-grid,.journey-list{grid-template-columns:1fr}.page-intro{padding:42px 0}.page-intro p{font-size:1.04rem}.biography{padding:36px 0}.biography p{font-size:1.04rem}.navigation-card,.empty-card,.contact-panel{padding:22px}.section-nav>.wrap{gap:12px 21px}.hero .intro{font-size:1.3rem}}
+
+/* Academic journey — scoped to the About page */
+.academic-journey{list-style:none;position:relative;max-width:900px;margin:0;padding:0 0 0 26px}
+.academic-journey::before{content:"";position:absolute;left:6px;top:21px;bottom:21px;width:1px;background:#bd9c9f}
+.journey-step{position:relative;display:grid;grid-template-columns:140px minmax(0,1fr);gap:16px;align-items:start;margin:0 0 12px;padding:18px 22px;background:#fffdf8;border:1px solid var(--line);border-radius:4px}
+.journey-step::before{content:"";position:absolute;top:21px;left:-26px;width:12px;height:12px;box-sizing:border-box;border:2px solid #f1e9dd;border-radius:50%;background:var(--teal)}
+.journey-step:last-child{margin-bottom:0}
+.journey-date{color:var(--teal);font-size:.87rem;font-weight:700;padding-top:3px}
+.journey-detail h3{font-family:var(--serif);font-size:1.35rem;font-weight:600;line-height:1.25;color:var(--navy);margin:0 0 4px}
+.journey-program{font-size:.96rem;color:var(--ink);font-weight:500;margin:0 0 3px}
+.journey-institution{font-size:.88rem;color:var(--muted);margin:0}
+.journey-step-final{border-color:#b58b94;background:#fbf3eb}
+.journey-step-final::before{background:var(--navy)}
+.academic-extra{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 34px}
+@media(max-width:900px){.academic-extra{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.academic-journey{padding-left:20px}.academic-journey::before{left:5px}.journey-step{grid-template-columns:minmax(0,1fr);gap:5px;padding:15px 16px}.journey-step::before{left:-21px}.journey-date{padding-top:0}.academic-extra{grid-template-columns:minmax(0,1fr);gap:28px}}
+@media print{.journey-step{break-inside:avoid}.academic-journey{padding-left:0}.academic-journey::before,.journey-step::before{display:none}.academic-extra{display:block}.academic-extra>div{margin-bottom:18px}}
