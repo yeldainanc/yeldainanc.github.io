@@ -19,7 +19,7 @@ section{padding:76px 0;border-bottom:1px solid var(--line)}.subtle{background:#f
 @media screen {
 .profile-portrait{width:min(100%,420px);height:auto;aspect-ratio:auto;margin:0;padding:9px;display:block;align-self:center;justify-self:end;box-shadow:0 18px 36px rgba(25,7,13,.22);border:1px solid #c4a382;background:#f5ebd8}
 .profile-portrait::before,.profile-portrait::after{display:none}
-.profile-portrait img{display:block;width:100%;height:auto;object-fit:contain;object-position:center;background:#fff;border:1px solid #b79a79}
+.profile-portrait img{display:block;width:100%;height:auto;aspect-ratio:3 / 2;object-fit:cover;object-position:center 12%;background:#fff;border:1px solid #b79a79}
 @media(max-width:1080px){.profile-portrait{width:min(100%,360px);aspect-ratio:auto}}
 @media(max-width:620px){.profile-portrait{width:min(100%,350px);aspect-ratio:auto;margin:0 auto;padding:7px;justify-self:center}}
 }
