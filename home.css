@@ -48,3 +48,11 @@
 
 
 .home-blog-posts{display:grid;gap:14px;min-width:0}
+
+/* Seasonal home welcome illustration: original full image, no cropping. */
+.welcome-art{grid-column:2;grid-row:1;display:flex;justify-content:center;align-items:center;min-width:0}
+.welcome-art-frame{margin:0;padding:5px;max-width:100%;width:auto;background:#f5ebd8;border:1px solid #c4a382;box-shadow:0 9px 22px rgba(25,7,13,.16)}
+.welcome-art-frame img{display:block;width:auto;max-width:100%;height:auto;max-height:365px;object-fit:contain}
+.welcome-greeting h1{font-size:clamp(2.75rem,5.05vw,4.65rem);white-space:normal;overflow-wrap:normal}
+@media(max-width:1080px){.welcome-art-frame img{max-height:340px}}
+@media(max-width:780px){.welcome-art{grid-column:1;grid-row:1}.welcome-art-frame img{max-height:240px}.welcome-layout{gap:24px}.welcome-greeting h1{font-size:clamp(2.6rem,9.5vw,3.6rem)}}

@@ -17,12 +17,33 @@
 <script src="site.js" defer></script>
 <link rel="shortcut icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+<meta property="og:image" content="https://yeldainanc.github.io/otonom-teslimatta-matematigin-rotasi.webp">
+<meta property="og:image:width" content="1672">
+<meta property="og:image:height" content="941">
+<meta property="og:image:alt" content="İstanbul’da sürücüsüz teslimat aracı, yaya algılama, yapay sinir ağı ve rota planlamasını gösteren temsili görsel.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+.notebook-cover{margin:0 0 28px;width:100%}
+.notebook-cover img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:4px}
+.notebook-cover figcaption{font-size:.83rem;line-height:1.5;color:var(--muted);margin-top:8px;text-align:left}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  const cover=document.querySelector('.notebook-cover img');
+  if(!cover)return;
+  function syncAlt(){cover.alt=document.documentElement.lang==='en'?cover.dataset.altEn:cover.dataset.altTr;}
+  syncAlt();
+  new MutationObserver(syncAlt).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+});
+</script>
+<link rel="stylesheet" href="holiday.css?v=20261220-1">
 </head>
 <body>
 <a class="skip" href="#main" data-en="Skip to content" data-tr="İçeriğe geç">İçeriğe geç</a><header><div class="wrap top"><a href="index.html" class="brand"><span data-en="Yelda Inanc" data-tr="Yelda İnanç">Yelda İnanç</span> <small>PhD</small></a><div class="nav-cluster"><div class="lang" aria-label="Dil seçimi"><button id="tr" aria-pressed="true">TR</button><button id="en" aria-pressed="false">EN</button></div><button class="menu" id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menü">☰</button></div><nav id="nav"><a href="index.html" data-en="Hello" data-tr="Merhaba">Merhaba</a><a href="ben-kimim.html" data-en="Who Am I?" data-tr="Ben Kimim?">Ben Kimim?</a><a href="calisma-masam.html" data-en="My Desk" data-tr="Çalışma Masam">Çalışma Masam</a><a href="defterim.html" aria-current="page" data-en="My Notebook" data-tr="Defterim">Defterim</a><a href="yolculuklar.html" data-en="Journeys" data-tr="Yolculuklar">Yolculuklar</a><a href="atolyem.html" data-en="My Studio" data-tr="Atölyem">Atölyem</a><a href="selam-ver.html" data-en="Say Hello" data-tr="Selam Ver">Selam Ver</a></nav></div></header>
 <main id="main">
-<section class="page-intro notebook-article-intro"><div class="wrap notebook-column"><a href="defterim.html" class="notebook-back" data-tr="← Defterim’e dön" data-en="← Back to My Notebook">← Defterim’e dön</a><div class="notebook-meta"><span class="notebook-category" data-tr="Akademiden Notlar" data-en="Notes from Academia">Akademiden Notlar</span><span aria-hidden="true">·</span><time datetime="2026-12-20" data-tr="20 Aralık 2026" data-en="20 December 2026">20 Aralık 2026</time></div><h1 data-tr="Hocam, Biz Bu Matematiği Nerede Kullanacağız?" data-en="Where Are We Going to Use This Mathematics, Professor?">Hocam, Biz Bu Matematiği Nerede Kullanacağız?</h1><p class="notebook-author" data-tr="Yelda İnanç, PhD" data-en="Yelda Inanc, PhD">Yelda İnanç, PhD</p></div></section>
+<section class="page-intro notebook-article-intro"><div class="wrap notebook-column"><a href="defterim.html" class="notebook-back" data-tr="← Defterim’e dön" data-en="← Back to My Notebook">← Defterim’e dön</a><div class="notebook-meta"><span class="notebook-category" data-tr="Akademiden Notlar" data-en="Notes from Academia">Akademiden Notlar</span><span aria-hidden="true">·</span><time datetime="2026-12-20" data-tr="20 Aralık 2026" data-en="20 December 2026">20 Aralık 2026</time></div><h1 data-tr="Hocam, Biz Bu Matematiği Nerede Kullanacağız?" data-en="Where Are We Going to Use This Mathematics, Professor?">Hocam, Biz Bu Matematiği Nerede Kullanacağız?</h1><p class="notebook-author" data-tr="Yelda İnanç, PhD" data-en="Yelda Inanc, PhD">Yelda İnanç, PhD</p></div></section><div class="holiday-divider" aria-hidden="true"></div>
 <section class="notebook-body"><div class="wrap notebook-column"><article class="notebook-prose">
+<figure class="notebook-cover"><img src="otonom-teslimatta-matematigin-rotasi.webp" width="1672" height="941" alt="İstanbul’da sürücüsüz teslimat aracı, yaya algılama, yapay sinir ağı ve rota planlamasını gösteren temsili görsel." data-alt-tr="İstanbul’da sürücüsüz teslimat aracı, yaya algılama, yapay sinir ağı ve rota planlamasını gösteren temsili görsel." data-alt-en="Illustration of an autonomous delivery vehicle in Istanbul, pedestrian detection, an artificial neural network and route planning." loading="eager" decoding="async"><figcaption data-tr="Sürücüsüz teslimatta çevreyi algılama, karar verme ve rota planlama süreçlerini temsil eden illüstrasyon." data-en="An illustration representing perception, decision-making and route planning in autonomous delivery.">Sürücüsüz teslimatta çevreyi algılama, karar verme ve rota planlama süreçlerini temsil eden illüstrasyon.</figcaption></figure>
 <p data-tr="Üniversitede öğrencilerden sıkça duyduğumuz sorulardan biri: “Hocam, biz bu matematiği gerçek hayatta nerede kullanacağız?” İtiraf ediyorum, ben de hocalarıma zamanında sormuştum." data-en="One question we often hear from university students is, “Professor, where are we going to use this mathematics in real life?” I must admit that I once asked my professors the very same question.">Üniversitede öğrencilerden sıkça duyduğumuz sorulardan biri: “Hocam, biz bu matematiği gerçek hayatta nerede kullanacağız?” İtiraf ediyorum, ben de hocalarıma zamanında sormuştum.</p>
 <p data-tr="Gelin, bu soruya lojistik alanında bir araştırmacı olarak sürücüsüz araçlar üzerinden cevap verelim." data-en="As a researcher in logistics, let me explore this question with you through the example of autonomous vehicles.">Gelin, bu soruya lojistik alanında bir araştırmacı olarak sürücüsüz araçlar üzerinden cevap verelim.</p>
 <p data-tr="Bir an için sürücüsüz bir araç olduğunuzu hayal edin. İstanbul trafiğindesiniz. Önünüzde aniden duran bir taksi, sağınızda ilerleyen bir motosiklet, karşıya geçmeye çalışan bir yaya var. Üstelik yetiştirmeniz gereken bir teslimatınız da var." data-en="Imagine for a moment that you are an autonomous vehicle. You are caught in Istanbul traffic. A taxi suddenly stops in front of you, a motorcycle is moving along on your right, and a pedestrian is trying to cross the street. On top of all that, you have a delivery to make on time.">Bir an için sürücüsüz bir araç olduğunuzu hayal edin. İstanbul trafiğindesiniz. Önünüzde aniden duran bir taksi, sağınızda ilerleyen bir motosiklet, karşıya geçmeye çalışan bir yaya var. Üstelik yetiştirmeniz gereken bir teslimatınız da var.</p>

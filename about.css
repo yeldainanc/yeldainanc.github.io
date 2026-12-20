@@ -1,0 +1,10 @@
+
+/* About page: the personal greeting and original portrait. */
+.about-welcome-layout{min-height:340px;padding:32px 0 35px}
+.about-intro .welcome-profile{margin-top:0}
+.about-intro .welcome-portrait{width:174px}
+.about-page-label{font-size:.9rem;color:#e6d0ad;font-weight:600;margin:0 0 8px}
+.about-welcome h1{margin:0;font-size:clamp(3rem,5.5vw,5rem)}
+@media(max-width:780px){.about-welcome-layout{min-height:0;padding:28px 0 34px;gap:25px}.about-intro .welcome-portrait{width:145px}.about-welcome h1{font-size:3rem}}
+
+.about-biography-title{color:var(--navy);font-family:var(--serif);font-size:clamp(1.9rem,3vw,2.75rem);line-height:1.2;margin:0 0 20px;font-weight:400}
