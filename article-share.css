@@ -1,0 +1,16 @@
+
+/* Compact article-level share controls. */
+.article-share{padding:20px 0 23px;margin:20px 0 24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.article-share h2{font-family:var(--serif);font-size:1.45rem;line-height:1.25;color:var(--navy);margin:0 0 12px;font-weight:500}
+.share-buttons{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.share-button{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:7px 12px;border:1px solid #c7b7a9;border-radius:4px;background:#fffdf8;color:var(--navy);font:600 .84rem/1.45 var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .15s,border-color .15s}
+.share-button:hover,.share-button:focus-visible{background:#f1e8dc;border-color:#a9818d;color:var(--navy);text-decoration:none}
+.share-button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.article-share [hidden]{display:none!important}
+.share-feedback{font-size:.86rem;line-height:1.5;color:var(--teal);margin:12px 0 0}
+.share-feedback:empty{display:none}
+.share-manual{margin:12px 0 0}
+.share-manual label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.share-manual input{display:block;width:100%;max-width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:4px;background:#fffdf8;font:inherit;color:var(--ink)}
+@media(max-width:480px){.share-button{padding:7px 10px;font-size:.8rem}.share-buttons{gap:6px}}
+@media print{.article-share{display:none!important}}
